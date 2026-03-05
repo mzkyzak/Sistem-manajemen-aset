@@ -1,5 +1,7 @@
 # Sistem Manajemen Aset Laravel 💻
 
+<img width="1365" height="767" alt="Screenshot_211" src="https://github.com/user-attachments/assets/52b267c8-1cb0-43f2-82e1-4d6d41cedb6a" />
+
 ## 1. Download Project
 
 Download full source code:
